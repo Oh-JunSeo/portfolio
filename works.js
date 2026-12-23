@@ -1,0 +1,166 @@
+/* 생성 영상 목록. 파일은 works 폴더에. 비운 항목은 화면에 안 나옴.
+   cat = 종류. 애니메이션, 숏드라마, 광고 순으로 나오고, 같은 종류끼리는 적은 순서대로. 한 줄에 3개.
+   video·image·voice·sub·music·previz·edit = 영상·이미지·보이스·자막·음악·프리비즈·편집에 쓴 모델과 툴. 한 줄에 하나씩 나옴.
+   note = 제목 옆 작은 글씨, role = 제목 아래 맡은 역할 한 줄, poster = 목록에 보이는 대표 장면, refs = 레퍼런스 이미지 ['works/1-1.png', ...], ratio: '16:9' | '9:16' | '21:9' */
+window.WORKS = [
+  {
+    cat: '애니메이션',
+    ratio: '16:9',
+    src: 'works/ani-1.mp4',
+    poster: 'works/ani-1.webp',
+    title: '최상급 유물대신 노예녀를 얻음 1화',
+    video: ['Seedance 2.5'],
+    image: ['Seedream 5.5'],
+    edit: ['FilmCraft'],
+    refs: []
+  },
+  {
+    cat: '애니메이션',
+    ratio: '16:9',
+    src: 'works/ani-2.mp4',
+    poster: 'works/ani-2.webp',
+    title: '최상급 유물대신 노예녀를 얻음 전투씬 1',
+    video: ['Kling 4.5'],
+    image: ['Seedream 5.5'],
+    edit: [],
+    refs: []
+  },
+  {
+    cat: '애니메이션',
+    ratio: '16:9',
+    src: 'works/ani-3.mp4',
+    poster: 'works/ani-3.webp',
+    title: '최상급 유물대신 노예녀를 얻음 전투씬 2',
+    video: ['Kling 4.5'],
+    image: ['Seedream 5.5'],
+    edit: [],
+    refs: []
+  },
+  {
+    cat: '애니메이션',
+    ratio: '16:9',
+    src: 'works/ani-4.mp4',
+    poster: 'works/ani-4.webp',
+    title: '최상급 유물대신 노예녀를 얻음 쿠키',
+    video: ['Kling 4.5'],
+    image: ['Seedream 5.5'],
+    edit: [],
+    refs: []
+  },
+  {
+    cat: '애니메이션',
+    ratio: '16:9',
+    src: 'works/ani-5.mp4',
+    poster: 'works/ani-5.webp',
+    title: '금요일인데 알징?',
+    video: ['Kling 4.5'],
+    image: ['Seedream 5.5'],
+    edit: ['Premiere Pro'],
+    refs: []
+  },
+  {
+    cat: '숏드라마',
+    ratio: '9:16',
+    src: 'works/short-1.mp4',
+    poster: 'works/short-1.webp',
+    title: '아버지의 개가 나를 길들인다 1',
+    video: ['Seedance 2.5', 'MAGI-2'],
+    image: ['Nano Banana Pro', 'Seedream 5.5'],
+    edit: ['FilmCraft'],
+    refs: []
+  },
+  {
+    cat: '숏드라마',
+    ratio: '9:16',
+    src: 'works/short-2.mp4',
+    poster: 'works/short-2.webp',
+    title: '아버지의 개가 나를 길들인다 2',
+    video: ['Seedance 2.6'],
+    image: ['Seedream 5.5'],
+    voice: ['MiniMax Voice'],
+    edit: ['FilmCraft'],
+    refs: []
+  },
+  {
+    cat: '광고',
+    ratio: '16:9',
+    src: 'works/ad-3.mp4',
+    poster: 'works/ad-3.webp',
+    title: 'GV90 NEOLUN 광고',
+    note: '개인 작업 · 비공식',
+    video: ['MAGI-2'],
+    image: ['Seedream 5.5'],
+    music: ['ElevenLabs Music V2.5'],
+    previz: ['Blender'],
+    edit: ['ChatGPT'],
+    refs: []
+  },  {
+    cat: '광고',
+    ratio: '16:9',
+    src: 'works/ad-1.mp4',
+    poster: 'works/ad-1.webp',
+    title: '유아용 가상 스낵바 광고',
+    video: ['HappyWan', 'Seedance 2.6'],
+    image: ['Nano Banana Pro', 'Seedream 5.5'],
+    edit: [],
+    refs: []
+  },
+  {
+    cat: '광고',
+    ratio: '9:16',
+    src: 'works/ad-2.mp4',
+    poster: 'works/ad-2.webp',
+    title: '가상 화장품 브랜드 광고',
+    video: ['Seedance 2.6'],
+    image: [],
+    voice: ['MiniMax Voice'],
+    edit: ['Codex'],
+    refs: []
+  },
+
+  {
+    cat: '광고',
+    ratio: '9:16',
+    src: 'works/ad-4.mp4',
+    poster: 'works/ad-4.webp',
+    title: '엽떡 흑임자맛 가상 바이럴마케팅',
+    note: '개인 작업 · 비공식',
+    video: ['Muse Video 2.0'],
+    image: ['Seedream 5.5', 'GPT Image'],
+    edit: ['ChatGPT', 'Claude'],
+    refs: []
+  },
+  {
+    cat: '광고',
+    ratio: '9:16',
+    src: 'works/ad-5.mp4',
+    poster: 'works/ad-5.webp',
+    title: '가상 패션 브랜드 남자 버전',
+    video: ['Muse Video 2.0'],
+    image: ['Seedream 5.5'],
+    edit: [],
+    refs: []
+  },
+  {
+    cat: '광고',
+    ratio: '9:16',
+    src: 'works/ad-6.mp4',
+    poster: 'works/ad-6.webp',
+    title: '가상 패션 브랜드 여자 버전',
+    video: ['Muse Video 2.0'],
+    image: ['Seedream 5.5'],
+    edit: [],
+    refs: []
+  },
+  {
+    cat: '광고',
+    ratio: '9:16',
+    src: 'works/ad-7.mp4',
+    poster: 'works/ad-7.webp',
+    title: '가상 향수 브랜드',
+    video: ['Muse Video 2.0'],
+    image: ['Seedream 5.5'],
+    edit: [],
+    refs: []
+  },
+];

@@ -163,4 +163,15 @@ window.WORKS = [
     edit: [],
     refs: []
   },
+  {
+    cat: '광고',
+    ratio: '9:16',
+    src: 'works/ad-8.mp4',
+    poster: 'works/ad-8.webp',
+    title: '가상 배달 앱 광고',
+    video: ['Muse Video 2.0'],
+    image: ['Seedream 5.5'],
+    edit: [],
+    refs: []
+  },
 ];

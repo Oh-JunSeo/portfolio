@@ -406,7 +406,7 @@ html{scroll-padding-top:56px}
 .case img,.case video{display:block;width:100%;height:100%;object-fit:cover;background:var(--dark);border-radius:2px}
 .c-pre video{height:auto;aspect-ratio:32/9}
 .c-sheet{display:grid;grid-template-columns:16fr repeat(3,5.0625fr);gap:12px}.c-sheet>*{aspect-ratio:9/16}.c-sheet>:first-child{aspect-ratio:16/9}
-.c-row{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;margin-top:88px}.c-row .case+.case{margin-top:0}
+.c-row{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;margin-top:88px}.c-row .case+.case{margin-top:0}.c-row+.case{margin-top:88px}
 @media (max-width:820px){.c-row{grid-template-columns:minmax(0,1fr);gap:88px}}
 .c-fix{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.c-fix figcaption{margin-bottom:8px;font-size:15px;font-weight:700}.c-fix img,.c-fix video{height:auto;aspect-ratio:9/16}
 @media (max-width:820px){.case h3{font-size:20px}.case>p{font-size:16px}.c-sheet{grid-template-columns:repeat(3,1fr);gap:8px}.c-sheet>:first-child{grid-column:1/-1}.c-fix{grid-template-columns:1fr}}
@@ -487,9 +487,6 @@ html{scroll-padding-top:56px}
     <div class="c-sheet"><img src="solve/sheet.webp" alt="회색 배경의 수트 남자 캐릭터 시트. 정면 바스트 숏과 전신 정면, 측면, 뒷면"><img src="solve/cut-6.webp" loading="lazy" alt="같은 인물이 야경 앞에서 내려다보는 컷"><img src="solve/cut-4.webp" loading="lazy" alt="같은 인물의 얼굴 클로즈업 컷"><img src="solve/cut-3.webp" loading="lazy" alt="같은 인물이 밤에 운전하는 컷"></div>
     <p>정면 바스트 숏과 전신 정면·측면·후면으로 구성했습니다. 배경은 프롬프트의 조명 색이 정확히 반영되도록 회색 단색을 사용했습니다. 표정 시트는 얼굴이 달라지는 원인이 되어 제외했습니다.</p></article>
   <!-- 다시 만든 영상이 생기면 세 번째 figure 로 추가 -->
-  <article class="case"><h3>프리비즈</h3>
-    <figure class="c-pre"><div class="tvv"><video src="solve/previz.mp4" poster="solve/previz.webp" muted playsinline preload="none"></video><button type="button" class="w-play" aria-label="프리비즈와 결과물 비교 영상 재생"></button></div></figure>
-    <p>프롬프트만으로 구현하기 어려운 카메라 무빙은 3D 프리비즈를 먼저 제작했습니다. 프리비즈는 ChatGPT 6.1 Terra xhigh로 생성했습니다.</p></article>
   <div class="c-row">
   <article class="case"><h3>컷 수정</h3>
     <div class="c-fix"><figure><figcaption>틀린 컷</figcaption><img src="solve/fix-1.webp" loading="lazy" alt="휴대폰 뒷면이 카메라를 향한 틀린 컷"></figure><figure><figcaption>수정한 이미지</figcaption><img src="solve/fix-2.webp" loading="lazy" alt="휴대폰만 수정한 이미지"></figure></div>
@@ -498,6 +495,9 @@ html{scroll-padding-top:56px}
     <div class="c-fix"><figure><figcaption>수정 전</figcaption><div class="tvv"><video src="solve/line-1.mp4" poster="solve/line-1.webp" playsinline preload="none"></video><button type="button" class="w-play" aria-label="대사 수정 전 영상 재생"></button></div></figure><figure><figcaption>수정 후</figcaption><div class="tvv"><video src="solve/line-2.mp4" poster="solve/line-2.webp" playsinline preload="none"></video><button type="button" class="w-play" aria-label="대사 수정 후 영상 재생"></button></div></figure></div>
     <p>대사 오류가 있는 부분은 기존 음성을 레퍼런스로 넣어 다시 생성했습니다. 일레븐랩스, 시드 오디오, 미니맥스를 비교해 원래 목소리와 가장 비슷한 미니맥스를 사용했습니다.</p></article>
   </div>
+  <article class="case"><h3>프리비즈</h3>
+    <figure class="c-pre"><div class="tvv"><video src="solve/previz.mp4" poster="solve/previz.webp" muted playsinline preload="none"></video><button type="button" class="w-play" aria-label="프리비즈와 결과물 비교 영상 재생"></button></div></figure>
+    <p>프롬프트만으로 구현하기 어려운 카메라 무빙은 3D 프리비즈를 먼저 제작했습니다. 프리비즈는 ChatGPT 6.1 Terra xhigh로 생성했습니다.</p></article>
 </div></section>
 
 <section id="process"><div class="wrap">

@@ -400,10 +400,11 @@ html{scroll-padding-top:56px}
 .w-group.top4{grid-template-columns:repeat(2,minmax(0,1fr))}
 .w-more{display:block;margin:48px auto 0;padding:14px 40px;border:1px solid #565A68;border-radius:2px;background:none;color:#fff;font:inherit;font-size:16px;font-weight:700;cursor:pointer}.w-more:hover{border-color:#fff}.w-rest{margin-top:72px}.w-more[hidden],.w-rest[hidden]{display:none}
 @media (max-width:820px){.w-group.top4{grid-template-columns:minmax(0,1fr)}.w-more{margin-top:36px}.w-rest{margin-top:56px}}
-/* 문제 해결 */
+/* 제작 과정 */
 .case{border-top:1px solid var(--ink);padding-top:28px}.case+.case{margin-top:88px}.case[hidden]{display:none}
 .case h3{font-size:24px;font-weight:800;line-height:1.4;margin-bottom:24px}.case>p{margin-top:24px;max-width:760px;font-size:18px;line-height:1.8}
 .case img,.case video{display:block;width:100%;height:100%;object-fit:cover;background:var(--dark);border-radius:2px}
+.c-pre video{height:auto;aspect-ratio:32/9}.c-pre figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
 .c-sheet{display:grid;grid-template-columns:16fr repeat(3,5.0625fr);gap:12px}.c-sheet>*{aspect-ratio:9/16}.c-sheet>:first-child{aspect-ratio:16/9}
 .c-fix{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,360px));gap:20px}.c-fix figcaption{margin-bottom:8px;font-size:15px;font-weight:700}.c-fix img,.c-fix video{height:auto;aspect-ratio:9/16}
 .c-voice{display:flex;flex-wrap:wrap;gap:12px}.c-voice button{padding:14px 24px;border:1px solid var(--ink);border-radius:2px;background:none;color:inherit;font:inherit;font-weight:700;cursor:pointer}.c-voice button[aria-pressed=true]{background:var(--ink);color:#fff}
@@ -425,7 +426,7 @@ html{scroll-padding-top:56px}
 </head>
 <body>
 
-<header class="bar-top"><nav class="wrap" aria-label="주요 메뉴"><a href="#plan">성과</a><a href="#reel">작품</a><a href="#solve">문제 해결</a><a href="#process">자동화</a><a href="#contact">연락처</a></nav></header>
+<header class="bar-top"><nav class="wrap" aria-label="주요 메뉴"><a href="#plan">성과</a><a href="#reel">작품</a><a href="#solve">제작 과정</a><a href="#process">자동화</a><a href="#contact">연락처</a></nav></header>
 
 <main id="top">
 <section class="hero">
@@ -481,18 +482,21 @@ html{scroll-padding-top:56px}
 </div></section>
 
 <section id="solve" class="grey"><div class="wrap">
-  <div class="head"><h2>문제 해결</h2></div>
-  <article class="case"><h3>캐릭터 시트 제작 방식</h3>
+  <div class="head"><h2>제작 과정</h2></div>
+  <article class="case"><h3>프리비즈</h3>
+    <figure class="c-pre"><video src="solve/previz.mp4" poster="solve/previz.webp" autoplay muted loop playsinline preload="metadata" aria-label="프리비즈와 결과물 비교 영상"></video><figcaption>제네시스 GV90 광고 주행 씬. 왼쪽 프리비즈, 오른쪽 결과물</figcaption></figure>
+    <p>프롬프트만으로 구현하기 어려운 카메라 무빙은 3D 프리비즈를 먼저 제작했습니다.</p></article>
+  <article class="case"><h3>캐릭터 시트</h3>
     <div class="c-sheet"><img src="solve/sheet.webp" alt="회색 배경의 수트 남자 캐릭터 시트. 정면 바스트 숏과 전신 정면, 측면, 뒷면"><img src="solve/cut-5.webp" loading="lazy" alt="같은 인물이 병실에서 웃는 컷"><img src="solve/cut-4.webp" loading="lazy" alt="같은 인물의 얼굴 클로즈업 컷"><img src="solve/cut-3.webp" loading="lazy" alt="같은 인물이 밤에 운전하는 컷"></div>
-    <p>얼굴이 잘 인식되도록 정면 바스트 숏을 크게 넣습니다. 배경이 회색이어야 프롬프트에 쓴 조명이 잘 먹습니다. 표정 시트까지 넣으면 얼굴이 자꾸 바뀌어서 뺐고, 표정은 프롬프트에 이목구비 움직임으로 적습니다.</p></article>
+    <p>정면 바스트 숏과 전신 정면·측면·후면으로 구성했습니다. 배경은 프롬프트의 조명 색이 정확히 반영되도록 회색 단색을 사용했습니다. 표정 시트는 얼굴이 달라지는 원인이 되어 제외했습니다.</p></article>
   <!-- 다시 만든 영상이 생기면 세 번째 figure 로 추가 -->
-  <article class="case"><h3>틀린 컷은 이미지를 고쳐 다시 만듭니다</h3>
+  <article class="case"><h3>컷 수정</h3>
     <div class="c-fix"><figure><figcaption>틀린 컷</figcaption><img src="solve/fix-1.webp" loading="lazy" alt="휴대폰 뒷면이 카메라를 향한 틀린 컷"></figure><figure><figcaption>수정한 이미지</figcaption><img src="solve/fix-2.webp" loading="lazy" alt="휴대폰만 수정한 이미지"></figure></div>
-    <p>전화를 받는 장면에서 휴대폰 뒷면이 카메라를 향해 나왔습니다. 구도는 맞아서 해당 프레임을 캡처해 휴대폰만 수정하고, 그 이미지를 첫 프레임으로 지정해 다시 생성했습니다.</p></article>
+    <p>통화 장면에서 휴대폰 뒷면이 보이는 오류가 있었습니다. 해당 프레임에서 휴대폰만 수정한 뒤, 첫 프레임으로 지정해 다시 생성했습니다.</p></article>
   <!-- 재료 대기: solve 폴더에 voice-1.mp3 ~ voice-4.mp3 를 넣고 article 의 hidden 을 지우면 표시 -->
-  <article class="case" hidden><h3>틀린 대사는 같은 목소리로 다시 만듭니다</h3>
+  <article class="case" hidden><h3>대사 수정</h3>
     <div class="c-voice"><button type="button" aria-pressed="false" data-src="solve/voice-1.mp3">원본</button><button type="button" aria-pressed="false" data-src="solve/voice-2.mp3">일레븐랩스</button><button type="button" aria-pressed="false" data-src="solve/voice-3.mp3">시드 오디오</button><button type="button" aria-pressed="false" data-src="solve/voice-4.mp3">미니맥스 보이스</button></div>
-    <p>영상에서 대사가 틀리게 나오면 캐릭터의 기존 음성을 레퍼런스로 넣어 그 대사만 다시 생성합니다. 일레븐랩스, 시드 오디오, 미니맥스 보이스를 비교했고, 원래 목소리와 가장 비슷한 미니맥스 보이스를 골랐습니다.</p>
+    <p>대사 오류가 있는 부분은 기존 음성을 레퍼런스로 넣어 다시 생성했습니다. 일레븐랩스, 시드 오디오, 미니맥스를 비교해 원래 목소리와 가장 비슷한 미니맥스를 사용했습니다.</p>
     <p class="c-date">2026년 12월 기준</p></article>
 </div></section>
 

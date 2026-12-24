@@ -200,4 +200,15 @@ window.WORKS = [
     edit: ['ChatGPT'],
     refs: []
   },
+  {
+    cat: '광고',
+    ratio: '16:9',
+    src: 'works/ad-11.mp4',
+    poster: 'works/ad-11.webp',
+    title: '가상 의류 브랜드 광고',
+    video: ['Muse Video 2.0'],
+    image: ['Seedream 5.5'],
+    edit: ['ChatGPT'],
+    refs: []
+  },
 ];

@@ -174,4 +174,15 @@ window.WORKS = [
     edit: [],
     refs: []
   },
+  {
+    cat: '광고',
+    ratio: '9:16',
+    src: 'works/ad-9.mp4',
+    poster: 'works/ad-9.webp',
+    title: '가상 반려견 간식 브랜드 광고',
+    video: ['Seedance 2.6'],
+    image: ['GPT Image', 'Seedream 5.5'],
+    edit: [],
+    refs: []
+  },
 ];

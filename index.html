@@ -404,7 +404,7 @@ html{scroll-padding-top:56px}
 .case{border-top:1px solid var(--ink);padding-top:28px}.case+.case{margin-top:88px}.case[hidden]{display:none}
 .case h3{font-size:24px;font-weight:800;line-height:1.4;margin-bottom:24px}.case>p{margin-top:24px;max-width:760px;font-size:18px;line-height:1.8}
 .case img,.case video{display:block;width:100%;height:100%;object-fit:cover;background:var(--dark);border-radius:2px}
-.c-pre video{height:auto;aspect-ratio:32/9}.c-pre figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
+.c-pre video{height:auto;aspect-ratio:32/9}
 .c-sheet{display:grid;grid-template-columns:16fr repeat(3,5.0625fr);gap:12px}.c-sheet>*{aspect-ratio:9/16}.c-sheet>:first-child{aspect-ratio:16/9}
 .c-fix{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,360px));gap:20px}.c-fix figcaption{margin-bottom:8px;font-size:15px;font-weight:700}.c-fix img,.c-fix video{height:auto;aspect-ratio:9/16}
 .c-voice{display:flex;flex-wrap:wrap;gap:12px}.c-voice button{padding:14px 24px;border:1px solid var(--ink);border-radius:2px;background:none;color:inherit;font:inherit;font-weight:700;cursor:pointer}.c-voice button[aria-pressed=true]{background:var(--ink);color:#fff}
@@ -484,8 +484,8 @@ html{scroll-padding-top:56px}
 <section id="solve" class="grey"><div class="wrap">
   <div class="head"><h2>제작 과정</h2></div>
   <article class="case"><h3>프리비즈</h3>
-    <figure class="c-pre"><div class="tvv"><video src="solve/previz.mp4" poster="solve/previz.webp" muted playsinline preload="none"></video><button type="button" class="w-play" aria-label="프리비즈와 결과물 비교 영상 재생"></button></div><figcaption>제네시스 GV90 광고 주행 씬. 왼쪽 프리비즈, 오른쪽 결과물</figcaption></figure>
-    <p>프롬프트만으로 구현하기 어려운 카메라 무빙은 3D 프리비즈를 먼저 제작했습니다.</p></article>
+    <figure class="c-pre"><div class="tvv"><video src="solve/previz.mp4" poster="solve/previz.webp" muted playsinline preload="none"></video><button type="button" class="w-play" aria-label="프리비즈와 결과물 비교 영상 재생"></button></div></figure>
+    <p>프롬프트만으로 구현하기 어려운 카메라 무빙은 3D 프리비즈를 먼저 제작했습니다. 프리비즈는 ChatGPT 6.1 Terra xhigh로 생성했습니다.</p></article>
   <article class="case"><h3>캐릭터 시트</h3>
     <div class="c-sheet"><img src="solve/sheet.webp" alt="회색 배경의 수트 남자 캐릭터 시트. 정면 바스트 숏과 전신 정면, 측면, 뒷면"><img src="solve/cut-5.webp" loading="lazy" alt="같은 인물이 병실에서 웃는 컷"><img src="solve/cut-4.webp" loading="lazy" alt="같은 인물의 얼굴 클로즈업 컷"><img src="solve/cut-3.webp" loading="lazy" alt="같은 인물이 밤에 운전하는 컷"></div>
     <p>정면 바스트 숏과 전신 정면·측면·후면으로 구성했습니다. 배경은 프롬프트의 조명 색이 정확히 반영되도록 회색 단색을 사용했습니다. 표정 시트는 얼굴이 달라지는 원인이 되어 제외했습니다.</p></article>

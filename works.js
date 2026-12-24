@@ -1,11 +1,12 @@
 /* 생성 영상 목록. 파일은 works 폴더에. 비운 항목은 화면에 안 나옴.
    cat = 종류. 애니메이션, 숏드라마, 광고 순으로 나오고, 같은 종류끼리는 적은 순서대로. 한 줄에 3개.
    video·image·voice·sub·music·previz·edit = 영상·이미지·보이스·자막·음악·프리비즈·편집에 쓴 모델과 툴. 한 줄에 하나씩 나옴.
-   note = 제목 옆 작은 글씨, role = 제목 아래 맡은 역할 한 줄, poster = 목록에 보이는 대표 장면, refs = 레퍼런스 이미지 ['works/1-1.png', ...], ratio: '16:9' | '9:16' | '21:9' */
+   note = 제목 옆 작은 글씨, top = true 면 대표작으로 먼저 보임(4개), by = '회사 작업' 또는 '개인 작업', role = 제목 아래 맡은 역할 한 줄, poster = 목록에 보이는 대표 장면, refs = 레퍼런스 이미지 ['works/1-1.png', ...], ratio: '16:9' | '9:16' | '21:9' */
 window.WORKS = [
   {
     cat: '애니메이션',
     ratio: '16:9',
+    top: true,
     src: 'works/ani-1.mp4',
     poster: 'works/ani-1.webp',
     title: '최상급 유물대신 노예녀를 얻음 1화',
@@ -72,6 +73,7 @@ window.WORKS = [
   {
     cat: '숏드라마',
     ratio: '9:16',
+    top: true,
     src: 'works/short-2.mp4',
     poster: 'works/short-2.webp',
     title: '아버지의 개가 나를 길들인다 2',
@@ -84,6 +86,7 @@ window.WORKS = [
   {
     cat: '광고',
     ratio: '16:9',
+    top: true,
     src: 'works/ad-3.mp4',
     poster: 'works/ad-3.webp',
     title: 'GV90 NEOLUN 광고',
@@ -108,6 +111,7 @@ window.WORKS = [
   {
     cat: '광고',
     ratio: '9:16',
+    top: true,
     src: 'works/ad-2.mp4',
     poster: 'works/ad-2.webp',
     title: '가상 화장품 브랜드 광고',

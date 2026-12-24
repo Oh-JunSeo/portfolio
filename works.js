@@ -111,7 +111,6 @@ window.WORKS = [
   {
     cat: '광고',
     ratio: '9:16',
-    top: true,
     src: 'works/ad-2.mp4',
     poster: 'works/ad-2.webp',
     title: '가상 화장품 브랜드 광고',
@@ -203,6 +202,7 @@ window.WORKS = [
   {
     cat: '광고',
     ratio: '16:9',
+    top: true,
     src: 'works/ad-11.mp4',
     poster: 'works/ad-11.webp',
     title: '가상 의류 브랜드 광고',

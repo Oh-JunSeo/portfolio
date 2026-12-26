@@ -6,7 +6,6 @@ window.WORKS = [
   {
     cat: '애니메이션',
     ratio: '16:9',
-    top: true,
     src: 'works/ani-1.mp4',
     poster: 'works/ani-1.webp',
     title: '최상급 유물대신 노예녀를 얻음 1화',
@@ -84,7 +83,6 @@ window.WORKS = [
   {
     cat: '숏드라마',
     ratio: '9:16',
-    top: true,
     src: 'works/ep-3.mp4',
     poster: 'works/ep-3.webp',
     title: '아버지의 개가 나를 길들인다 3화',
@@ -119,7 +117,6 @@ window.WORKS = [
   {
     cat: '광고',
     ratio: '16:9',
-    top: true,
     src: 'works/ad-3.mp4',
     poster: 'works/ad-3.webp',
     title: 'GV90 NEOLUN 광고',
@@ -235,7 +232,6 @@ window.WORKS = [
   {
     cat: '광고',
     ratio: '16:9',
-    top: true,
     src: 'works/ad-11.mp4',
     poster: 'works/ad-11.webp',
     title: '가상 의류 브랜드 광고',

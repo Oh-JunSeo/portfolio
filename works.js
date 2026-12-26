@@ -215,7 +215,7 @@ window.WORKS = [
     cat: '광고',
     ratio: '9:16',
     src: 'works/ad-12.mp4',
-    poster: 'works/ad-12.webp',
+    poster: 'works/ad-12b.webp',
     title: '가상 시계 브랜드 광고',
     video: ['Seedance 2.6'],
     image: ['Seedream 5.5'],

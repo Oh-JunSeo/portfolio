@@ -6,6 +6,17 @@ window.WORKS = [
   {
     cat: '애니메이션',
     ratio: '16:9',
+    src: 'works/ani-6.mp4',
+    poster: 'works/ani-6.webp',
+    title: '세계를 먹어치우기로 했다',
+    video: [],
+    image: [],
+    edit: [],
+    refs: []
+  },
+  {
+    cat: '애니메이션',
+    ratio: '16:9',
     src: 'works/ani-1.mp4',
     poster: 'works/ani-1-t.webp',
     title: '최상급 유물대신 노예녀를 얻음 1화',

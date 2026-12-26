@@ -130,7 +130,7 @@ window.WORKS = [
   },  {
     cat: '광고',
     ratio: '16:9',
-    src: 'works/ad-11b.mp4',
+    src: 'works/ad-11c.mp4',
     poster: 'works/ad-11-t.webp',
     title: 'OUT OF SYSTEM 가상 의류 브랜드 광고',
     video: ['Muse Video 2.0'],

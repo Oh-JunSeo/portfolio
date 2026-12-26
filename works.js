@@ -233,7 +233,7 @@ window.WORKS = [
     cat: '광고',
     ratio: '9:16',
     src: 'works/ad-10.mp4',
-    poster: 'works/ad-10-t.webp',
+    poster: 'works/ad-10-t2.webp',
     title: 'AERIVO 가상 헤어드라이기 광고',
     video: ['Seedance 2.6'],
     image: ['Seedream 5.5'],

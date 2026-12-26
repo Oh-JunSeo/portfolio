@@ -61,7 +61,7 @@ window.WORKS = [
   {
     cat: '숏드라마',
     ratio: '9:16',
-    src: 'works/ep-1.mp4',
+    src: 'works/ep-1b.mp4',
     poster: 'works/ep-1b.webp',
     title: '아버지의 개가 나를 길들인다 1화',
     video: ['Seedance 2.5'],
@@ -83,7 +83,7 @@ window.WORKS = [
   {
     cat: '숏드라마',
     ratio: '9:16',
-    src: 'works/ep-3.mp4',
+    src: 'works/ep-3b.mp4',
     poster: 'works/ep-3.webp',
     title: '아버지의 개가 나를 길들인다 3화',
     video: ['Seedance 2.6', 'Muse Video 2.0'],
@@ -106,7 +106,7 @@ window.WORKS = [
   {
     cat: '숏드라마',
     ratio: '9:16',
-    src: 'works/ep-5.mp4',
+    src: 'works/ep-5b.mp4',
     poster: 'works/ep-5.webp',
     title: '아버지의 개가 나를 길들인다 5화',
     video: ['Seedance 2.6', 'Muse Video 2.0'],

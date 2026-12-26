@@ -587,7 +587,7 @@ html{scroll-padding-top:56px}
     side.textContent='';
     if(w.title) side.appendChild(el('h3','',w.title));
     function row(name,node){var d=el('div','w-row'); d.appendChild(el('h4','',name)); d.appendChild(node); side.appendChild(d); return d;}
-    [['영상','video'],['이미지','image'],['보이스','voice'],['자막','sub'],['음악','music'],['프리비즈','previz'],['편집','edit']].forEach(function(k){if((w[k[1]]||[]).length) row(k[0],el('p','w-tools',w[k[1]].join('\n')));});
+    [['영상','video'],['이미지','image'],['업스케일','upscale'],['보이스','voice'],['자막','sub'],['음악','music'],['효과음','sfx'],['프리비즈','previz'],['편집','edit']].forEach(function(k){if((w[k[1]]||[]).length) row(k[0],el('p','w-tools',w[k[1]].join('\n')));});
     if((w.refs||[]).length) row('레퍼런스 이미지',refs(w,true));
     dlg.classList.remove('solo'); dlg.classList.toggle('narrow',w.ratio==='9:16'); dlg.setAttribute('aria-label','영상 정보'); v.src=w.src; dlg.showModal(); side.scrollTop=0; v.play().catch(function(){});
   }

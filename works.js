@@ -1,6 +1,6 @@
 /* 생성 영상 목록. 파일은 works 폴더에. 비운 항목은 화면에 안 나옴.
    cat = 종류. 숏드라마, 애니메이션, 광고 순으로 나오고, 같은 종류끼리는 적은 순서대로. 종류마다 처음 3개만 보이고 나머지는 더보기.
-   video·image·voice·sub·music·previz·edit = 영상·이미지·보이스·자막·음악·프리비즈·편집에 쓴 모델과 툴. 한 줄에 하나씩 나옴.
+   video·image·upscale·voice·sub·music·sfx·previz·edit = 영상·이미지·업스케일·보이스·자막·음악·효과음·프리비즈·편집에 쓴 모델과 툴. 한 줄에 하나씩 나옴.
    note = 제목 옆 작은 글씨, by = '회사 작업' 또는 '개인 작업', role = 제목 아래 맡은 역할 한 줄, poster = 목록에 보이는 대표 장면, refs = 레퍼런스 이미지 ['works/1-1.png', ...], ratio: '16:9' | '9:16' | '21:9' */
 window.WORKS = [
   {
@@ -9,8 +9,12 @@ window.WORKS = [
     src: 'works/ani-6.mp4',
     poster: 'works/ani-6.webp',
     title: '세계를 먹어치우기로 했다',
-    video: [],
+    video: ['Seedance 2.6', 'Muse Video 2.0', 'Kling 4.5'],
     image: [],
+    upscale: ['Topaz Gaia'],
+    voice: ['Seed Audio 1.5'],
+    music: ['ElevenLabs Music V2.5'],
+    sfx: ['Mirelo SFX 2.0'],
     edit: [],
     refs: []
   },

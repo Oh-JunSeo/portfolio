@@ -485,8 +485,8 @@ html{scroll-padding-top:56px}
     <div class="c-fix"><figure><figcaption>틀린 컷</figcaption><img src="solve/fix-1.webp" loading="lazy" alt="휴대폰 뒷면이 카메라를 향한 틀린 컷"></figure><figure><figcaption>수정한 이미지</figcaption><img src="solve/fix-2.webp" loading="lazy" alt="휴대폰만 수정한 이미지"></figure></div>
     <p>통화 장면에서 휴대폰 뒷면이 보이는 오류가 있었습니다. 해당 프레임에서 휴대폰만 수정한 뒤, 첫 프레임으로 지정해 다시 생성했습니다.</p></article>
   <article class="case"><h3>대사 수정</h3>
-    <div class="c-fix"><figure><figcaption>수정 전</figcaption><div class="tvv"><video src="solve/line-1.mp4" poster="solve/line-1.webp" playsinline preload="none"></video><button type="button" class="w-play" aria-label="대사 수정 전 영상 재생"></button></div></figure><figure><figcaption>수정 후</figcaption><div class="tvv"><video src="solve/line-2.mp4" poster="solve/line-2.webp" playsinline preload="none"></video><button type="button" class="w-play" aria-label="대사 수정 후 영상 재생"></button></div></figure></div>
-    <p>대사 오류가 있는 부분은 기존 음성을 레퍼런스로 넣어 다시 생성했습니다. 일레븐랩스, 시드 오디오, 미니맥스를 비교해 원래 목소리와 가장 비슷한 미니맥스를 사용했습니다.</p></article>
+    <div class="c-fix"><figure><figcaption>수정 전</figcaption><div class="tvv"><video src="solve/line-1.mp4" poster="solve/line-1.webp" playsinline preload="none"></video><button type="button" class="w-play" aria-label="대사 수정 전 영상 재생"></button></div></figure><figure><figcaption>수정 후 (MiniMax Speech)</figcaption><div class="tvv"><video src="solve/line-2.mp4" poster="solve/line-2.webp" playsinline preload="none"></video><button type="button" class="w-play" aria-label="대사 수정 후 영상 재생"></button></div></figure></div>
+    <p>대사 오류가 있는 부분은 기존 음성을 오디오 생성 모델에 레퍼런스로 넣어 재생성했습니다. ElevenLabs, Seed Audio 1.5, MiniMax Speech 중 결과가 가장 좋은 것을 선택해 적용했습니다.</p></article>
   </div>
   <article class="case"><h3>프리비즈</h3>
     <figure class="c-pre"><div class="tvv"><video src="solve/previz.mp4" poster="solve/previz.webp" muted playsinline preload="none"></video><button type="button" class="w-play" aria-label="프리비즈와 결과물 비교 영상 재생"></button></div></figure>

@@ -141,8 +141,8 @@ window.WORKS = [
   {
     cat: '광고',
     ratio: '16:9',
-    src: 'works/ad-1.mp4',
-    poster: 'works/ad-1-t.webp',
+    src: 'works/ad-1b.mp4',
+    poster: 'works/ad-1-t2.webp',
     title: 'OATY HILLS 유아용 가상 스낵바 광고',
     video: ['HappyWan', 'Seedance 2.6'],
     image: ['Nano Banana Pro', 'Seedream 5.5'],

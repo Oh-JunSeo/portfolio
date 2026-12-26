@@ -72,7 +72,7 @@ window.WORKS = [
   {
     cat: '숏드라마',
     ratio: '9:16',
-    src: 'works/ep-2.mp4',
+    src: 'works/ep-2b.mp4',
     poster: 'works/ep-2.webp',
     title: '아버지의 개가 나를 길들인다 2화',
     video: ['Seedance 2.5'],

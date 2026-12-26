@@ -72,8 +72,8 @@ window.WORKS = [
   {
     cat: '숏드라마',
     ratio: '9:16',
-    src: 'works/ep-2b.mp4',
-    poster: 'works/ep-2.webp',
+    src: 'works/ep-2c.mp4',
+    poster: 'works/ep-2c.webp',
     title: '아버지의 개가 나를 길들인다 2화',
     video: ['Seedance 2.5'],
     image: ['Nano Banana Pro', 'Seedream 5.5'],
@@ -248,6 +248,17 @@ window.WORKS = [
     title: 'VELTOR 가상 시계 브랜드 광고',
     video: ['Seedance 2.6'],
     image: ['Seedream 5.5'],
+    edit: ['ChatGPT'],
+    refs: []
+  },
+  {
+    cat: '광고',
+    ratio: '9:16',
+    src: 'works/ad-13.mp4',
+    poster: 'works/ad-13.webp',
+    title: 'ROOMORA 가상 인테리어 사이트 광고',
+    video: ['Seedance 2.6'],
+    image: ['Seedream 5.5', 'GPT Image'],
     edit: ['ChatGPT'],
     refs: []
   },

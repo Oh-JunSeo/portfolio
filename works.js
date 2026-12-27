@@ -180,18 +180,6 @@ window.WORKS = [
   {
     cat: '광고',
     ratio: '9:16',
-    src: 'works/ad-4.mp4',
-    poster: 'works/ad-4-t.webp',
-    title: '엽떡 흑임자맛 가상 바이럴마케팅',
-    note: '개인 작업 · 비공식',
-    video: ['Muse Video 2.0'],
-    image: ['Seedream 5.5', 'GPT Image'],
-    edit: ['ChatGPT', 'Claude'],
-    refs: []
-  },
-  {
-    cat: '광고',
-    ratio: '9:16',
     src: 'works/ad-7.mp4',
     poster: 'works/ad-7.webp',
     title: 'ORVÉ 가상 향수 브랜드',

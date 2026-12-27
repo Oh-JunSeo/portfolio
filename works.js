@@ -132,7 +132,7 @@ window.WORKS = [
   {
     cat: '광고',
     ratio: '16:9',
-    src: 'works/ad-3.mp4',
+    src: 'works/ad-3b.mp4',
     poster: 'works/ad-3-t.webp',
     title: 'GV90 NEOLUN 광고',
     note: '개인 작업 · 비공식',

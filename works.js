@@ -6,7 +6,7 @@ window.WORKS = [
   {
     cat: '애니메이션',
     ratio: '16:9',
-    src: 'works/ani-6b.mp4',
+    src: 'works/ani-6d.mp4',
     poster: 'works/ani-6c.webp',
     title: '세계를 먹어치우기로 했다',
     video: ['Seedance 2.6', 'Muse Video 2.0', 'Kling 4.5'],
@@ -132,7 +132,7 @@ window.WORKS = [
   {
     cat: '광고',
     ratio: '16:9',
-    src: 'works/ad-3b.mp4',
+    src: 'works/ad-3c.mp4',
     poster: 'works/ad-3-t.webp',
     title: 'GV90 NEOLUN 광고',
     note: '개인 작업 · 비공식',

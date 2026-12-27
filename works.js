@@ -6,8 +6,8 @@ window.WORKS = [
   {
     cat: '애니메이션',
     ratio: '16:9',
-    src: 'works/ani-6.mp4',
-    poster: 'works/ani-6.webp',
+    src: 'works/ani-6b.mp4',
+    poster: 'works/ani-6b.webp',
     title: '세계를 먹어치우기로 했다',
     video: ['Seedance 2.6', 'Muse Video 2.0', 'Kling 4.5'],
     image: [],

@@ -409,11 +409,15 @@ html{scroll-padding-top:56px}
 @media (max-width:820px){.c-edit{grid-template-columns:minmax(0,1fr)}}
 .c-sheet{display:grid;grid-template-columns:16fr repeat(3,5.0625fr);gap:12px}.c-sheet>*{aspect-ratio:9/16}.c-sheet>:first-child{aspect-ratio:16/9}
 .case>.c-one{max-width:none}
-@media (min-width:1200px){.case>.c-one{font-size:clamp(14px,1.19vw,18px);white-space:nowrap}}
+@media (min-width:1200px){.case>.c-one{font-size:clamp(14px,1.19vw,18px)}}
 .c-row{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;margin-top:88px}.c-row .case+.case{margin-top:0}.c-row+.case{margin-top:88px}
 @media (max-width:820px){.c-row{grid-template-columns:minmax(0,1fr);gap:88px}}
 .c-fix{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.c-fix figcaption{margin-bottom:8px;font-size:15px;font-weight:700}.c-fix img,.c-fix video{height:auto;aspect-ratio:9/16}
 @media (max-width:820px){.case h3{font-size:20px}.case>p{font-size:16px}.c-sheet{grid-template-columns:repeat(3,1fr);gap:8px}.c-sheet>:first-child{grid-column:1/-1}.c-fix{grid-template-columns:1fr}}
+.c-pre figcaption,.c-edit figcaption{margin-bottom:8px;font-size:15px;font-weight:700}.c-pre figcaption{display:grid;grid-template-columns:1fr 1fr}
+/* 휴대폰 위치 표시 + 확대 */
+.c-zoom{position:relative}.c-zoom::before{content:"";position:absolute;left:36.5%;top:26%;width:22%;aspect-ratio:1;transform:translate(-50%,-50%);border:3px solid #fff;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.35)}
+.c-zoom i{position:absolute;right:4%;bottom:2.5%;width:62%;aspect-ratio:1;border:3px solid #fff;border-radius:4px;background-size:469.6%;background-position:32.7% 22.8%;box-shadow:0 0 0 1px rgba(0,0,0,.35)}
 /* 섹션 폭 */
 @media (min-width:1024px){main>section>.wrap{max-width:min(1720px,94vw)}}
 .abox .apanel .demo.wait{display:grid;place-items:center;background:var(--card);color:var(--muted);font-size:20px;font-weight:700}
@@ -447,7 +451,7 @@ html{scroll-padding-top:56px}
   <div class="head">
 
     <h2>자체 IP 없던 플랫폼의 첫 오리지널 연재 애니메이션</h2>
-    <p class="desc">기획(키워드 분석, 시놉시스, 캐릭터)부터 스토리보드, 제작 디렉팅까지 맡아 팀을 이끌었습니다.</p>
+    <p class="desc">기획(키워드 분석, 시놉시스, 캐릭터)부터 스토리보드, 제작 디렉팅까지 맡았습니다.</p>
   </div>
   <div class="sum"><div><p><b>5.7%</b><span>애니 카테고리 코인 비중</span></p><p><b>77만</b><span>조회수</span></p><p><b>370만 개</b><span>누적 결제 코인</span></p><p><b>10%+</b><span>CVR</span></p></div></div>
   <div class="series">
@@ -482,18 +486,18 @@ html{scroll-padding-top:56px}
   <!-- 다시 만든 영상이 생기면 세 번째 figure 로 추가 -->
   <div class="c-row">
   <article class="case"><h3>컷 수정</h3>
-    <div class="c-fix"><figure><figcaption>틀린 컷</figcaption><img src="solve/fix-1.webp" loading="lazy" alt="휴대폰 뒷면이 카메라를 향한 틀린 컷"></figure><figure><figcaption>수정한 이미지</figcaption><img src="solve/fix-2.webp" loading="lazy" alt="휴대폰만 수정한 이미지"></figure></div>
+    <div class="c-fix"><figure><figcaption>틀린 컷</figcaption><div class="c-zoom"><img src="solve/fix-1.webp" loading="lazy" alt="휴대폰 뒷면이 카메라를 향한 틀린 컷"><i style="background-image:url(solve/fix-1.webp)"></i></div></figure><figure><figcaption>수정한 이미지</figcaption><div class="c-zoom"><img src="solve/fix-2.webp" loading="lazy" alt="휴대폰만 수정한 이미지"><i style="background-image:url(solve/fix-2.webp)"></i></div></figure></div>
     <p>통화 장면에서 휴대폰 뒷면이 보이는 오류가 있었습니다. 해당 프레임에서 휴대폰만 수정한 뒤,<br>첫 프레임으로 지정해 다시 생성했습니다.</p></article>
   <article class="case"><h3>대사 수정</h3>
     <div class="c-fix"><figure><figcaption>수정 전</figcaption><div class="tvv"><video src="solve/line-1.mp4" poster="solve/line-1.webp" playsinline preload="none"></video><button type="button" class="w-play" aria-label="대사 수정 전 영상 재생"></button></div></figure><figure><figcaption>수정 후 (MiniMax Speech)</figcaption><div class="tvv"><video src="solve/line-2.mp4" poster="solve/line-2.webp" playsinline preload="none"></video><button type="button" class="w-play" aria-label="대사 수정 후 영상 재생"></button></div></figure></div>
     <p>대사 오류는 기존 음성을 오디오 생성 모델에 레퍼런스로 넣어 재생성했습니다.<br>ElevenLabs, Seed Audio 1.5, MiniMax Speech 중 결과가 가장 좋은 것을 선택해 적용했습니다.</p></article>
   </div>
   <article class="case"><h3>프리비즈</h3>
-    <figure class="c-pre"><div class="tvv"><video src="solve/previz.mp4" poster="solve/previz.webp" muted playsinline preload="none"></video><button type="button" class="w-play" aria-label="프리비즈와 결과물 비교 영상 재생"></button></div></figure>
-    <p>프롬프트만으로 구현하기 어려운 카메라 무빙은 3D 프리비즈를 먼저 제작했습니다.</p></article>
+    <figure class="c-pre"><figcaption><span>프리비즈</span><span>결과물</span></figcaption><div class="tvv"><video src="solve/previz.mp4" poster="solve/previz.webp" muted playsinline preload="none"></video><button type="button" class="w-play" aria-label="프리비즈와 결과물 비교 영상 재생"></button></div></figure>
+    <p style="max-width:none">프롬프트만으로 구현하기 어려운 카메라 무빙은 3D 프리비즈를 먼저 만들고, 이를 레퍼런스로 넣어 생성했습니다.</p></article>
   <article class="case"><h3>영상 편집</h3>
-    <div class="c-edit"><figure><div class="tvv"><video src="solve/edit-2.mp4" poster="solve/edit-2.webp" playsinline preload="none"></video><button type="button" class="w-play" aria-label="숏드라마 완성본과 생성 컷 비교 영상 재생"></button></div></figure><figure><div class="tvv"><video src="solve/edit.mp4" poster="solve/edit.webp" playsinline preload="none"></video><button type="button" class="w-play" aria-label="완성본과 초안 비교 영상 재생"></button></div></figure></div>
-    <p style="max-width:none">생성한 클립을 컷 단위로 나눠 검수하고, 최종 선택 후 편집 또는 재생성을 진행한 뒤 FFmpeg를 활용해 자동 편집하였습니다.</p></article>
+    <div class="c-edit"><figure><figcaption>숏드라마: 완성본(왼쪽)과 생성 컷(오른쪽)</figcaption><div class="tvv"><video src="solve/edit-2.mp4" poster="solve/edit-2.webp" playsinline preload="none"></video><button type="button" class="w-play" aria-label="숏드라마 완성본과 생성 컷 비교 영상 재생"></button></div></figure><figure><figcaption>애니메이션: 완성본(위)과 초안(아래)</figcaption><div class="tvv"><video src="solve/edit.mp4" poster="solve/edit.webp" playsinline preload="none"></video><button type="button" class="w-play" aria-label="완성본과 초안 비교 영상 재생"></button></div></figure></div>
+    <p style="max-width:none">생성한 클립을 컷 단위로 검수해 문제가 있는 컷은 수정하거나 다시 생성하고, 최종 선택한 컷을 FFmpeg로 자동 편집했습니다.</p></article>
 </div></section>
 
 <section id="process"><div class="wrap">
@@ -547,7 +551,7 @@ html{scroll-padding-top:56px}
   <div class="job"><div><h3>AI 애니메이션 PD</h3><p>오디오·애니메이션 콘텐츠 플랫폼</p><p>재직 중</p></div>
     <ul>
       <li>오리지널 연재 애니메이션 시리즈 2개 기획·제작 총괄</li>
-      <li>PD 1명, 생성 작업자 1~2명, 편집자 1명, 사운드 1명으로 구성된 팀의 회차별 제작 일정 관리</li>
+      <li>PD 1명, 생성 작업자 1~2명, 편집자 1명, 사운드 1명으로 구성된 팀의 회차별 제작 일정 조율</li>
       <li>외주 성우 녹음 일정 조율</li>
       <li>오디오 콘텐츠 대본 및 첨부 이미지 검수 및 피드백</li>
     </ul></div>

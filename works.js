@@ -15,7 +15,7 @@ window.WORKS = [
     voice: ['Seed Audio 1.5'],
     music: ['ElevenLabs Music V2.5'],
     sfx: ['Mirelo SFX 2.0'],
-    edit: [],
+    edit: ['FFmpeg', 'Claude'],
     refs: []
   },
   {

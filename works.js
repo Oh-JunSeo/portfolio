@@ -8,7 +8,7 @@ window.WORKS = [
     ratio: '16:9',
     src: 'works/ani-6d.mp4',
     poster: 'works/ani-6c.webp',
-    title: '세계를 먹어치우기로 했다',
+    title: '세계를 먹어치우기로 했다 1화',
     video: ['Seedance 2.6', 'Muse Video 2.0', 'Kling 4.5'],
     image: [],
     upscale: ['Topaz Gaia'],

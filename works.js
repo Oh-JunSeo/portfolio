@@ -81,7 +81,7 @@ window.WORKS = [
     title: '아버지의 개가 나를 길들인다 1화',
     video: ['Seedance 2.5'],
     image: ['Nano Banana Pro', 'Seedream 5.5'],
-    edit: ['Claude'],
+    edit: ['FFmpeg', 'Claude'],
     refs: []
   },
   {
@@ -92,7 +92,7 @@ window.WORKS = [
     title: '아버지의 개가 나를 길들인다 2화',
     video: ['Seedance 2.5'],
     image: ['Nano Banana Pro', 'Seedream 5.5'],
-    edit: ['Claude'],
+    edit: ['FFmpeg', 'Claude'],
     refs: []
   },
   {
@@ -104,7 +104,7 @@ window.WORKS = [
     video: ['Seedance 2.6', 'Muse Video 2.0'],
     image: ['Seedream 5.5'],
     voice: ['MiniMax Voice'],
-    edit: ['Claude'],
+    edit: ['FFmpeg', 'Claude'],
     refs: []
   },
   {
@@ -115,7 +115,7 @@ window.WORKS = [
     title: '아버지의 개가 나를 길들인다 4화',
     video: ['Seedance 2.6', 'Muse Video 2.0'],
     image: ['Seedream 5.5'],
-    edit: ['Claude'],
+    edit: ['FFmpeg', 'Claude'],
     refs: []
   },
   {
@@ -126,7 +126,7 @@ window.WORKS = [
     title: '아버지의 개가 나를 길들인다 5화',
     video: ['Seedance 2.6', 'Muse Video 2.0'],
     image: ['Seedream 5.5'],
-    edit: ['Claude'],
+    edit: ['FFmpeg', 'Claude'],
     refs: []
   },
   {
@@ -140,7 +140,7 @@ window.WORKS = [
     image: ['Seedream 5.5'],
     music: ['ElevenLabs Music V2.5'],
     previz: ['Blender'],
-    edit: ['ChatGPT'],
+    edit: ['FFmpeg', 'ChatGPT'],
     refs: []
   },  {
     cat: '광고',
@@ -150,7 +150,7 @@ window.WORKS = [
     title: 'OUT OF SYSTEM 가상 의류 브랜드 광고',
     video: ['Muse Video 2.0'],
     image: ['Seedream 5.5'],
-    edit: ['ChatGPT'],
+    edit: ['FFmpeg', 'ChatGPT'],
     refs: []
   },
   {
@@ -173,16 +173,16 @@ window.WORKS = [
     video: ['Seedance 2.6'],
     image: [],
     voice: ['MiniMax Voice'],
-    edit: ['Codex'],
+    edit: ['FFmpeg', 'Codex'],
     refs: []
   },
 
   {
     cat: '광고',
     ratio: '9:16',
-    src: 'works/ad-7.mp4',
-    poster: 'works/ad-7.webp',
-    title: 'ORVÉ 가상 향수 브랜드',
+    src: 'works/ad-5b.mp4',
+    poster: 'works/ad-5-t2.webp',
+    title: 'MUJINJANG 가상 패션 브랜드 남자 버전',
     video: ['Muse Video 2.0'],
     image: ['Seedream 5.5'],
     edit: [],
@@ -202,9 +202,9 @@ window.WORKS = [
   {
     cat: '광고',
     ratio: '9:16',
-    src: 'works/ad-5b.mp4',
-    poster: 'works/ad-5-t2.webp',
-    title: 'MUJINJANG 가상 패션 브랜드 남자 버전',
+    src: 'works/ad-7.mp4',
+    poster: 'works/ad-7.webp',
+    title: 'ORVÉ 가상 향수 브랜드',
     video: ['Muse Video 2.0'],
     image: ['Seedream 5.5'],
     edit: [],
@@ -240,7 +240,7 @@ window.WORKS = [
     title: 'AERIVO 가상 헤어드라이기 광고',
     video: ['Seedance 2.6'],
     image: ['Seedream 5.5'],
-    edit: ['ChatGPT'],
+    edit: ['FFmpeg', 'ChatGPT'],
     refs: []
   },
   {
@@ -251,7 +251,7 @@ window.WORKS = [
     title: 'VELTOR 가상 시계 브랜드 광고',
     video: ['Seedance 2.6'],
     image: ['Seedream 5.5'],
-    edit: ['ChatGPT'],
+    edit: ['FFmpeg', 'ChatGPT'],
     refs: []
   },
   {
@@ -262,7 +262,7 @@ window.WORKS = [
     title: 'ROOMORA 가상 인테리어 사이트 광고',
     video: ['Seedance 2.6'],
     image: ['Seedream 5.5', 'GPT Image'],
-    edit: ['ChatGPT'],
+    edit: ['FFmpeg', 'ChatGPT'],
     refs: []
   },
 ];

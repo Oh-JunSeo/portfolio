@@ -213,7 +213,7 @@ window.WORKS = [
   {
     cat: '광고',
     ratio: '9:16',
-    src: 'works/ad-8b.mp4',
+    src: 'works/ad-8c.mp4',
     poster: 'works/ad-8-t.webp',
     title: 'YUM! 가상 배달 앱 광고',
     video: ['Muse Video 2.0'],

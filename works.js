@@ -217,7 +217,7 @@ window.WORKS = [
     title: 'YUM! 가상 배달 앱 광고',
     video: ['Muse Video 2.0'],
     image: ['Seedream 5.5'],
-    edit: [],
+    edit: ['FFmpeg', 'ChatGPT', 'HyperFrames'],
     refs: []
   },
   {

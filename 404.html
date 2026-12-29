@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>오준서 포트폴리오</title>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#32353f;color:#fff;font-family:sans-serif}a{color:#34d399}</style>
+</head>
+<body>
+<p><a href="/portfolio/">포트폴리오로 이동</a></p>
+<script src="/portfolio/works.js"></script>
+<script>
+/* 예전 영상 주소(works/ep-1b.mp4 등)로 들어오면 같은 번호의 최신 영상으로 보냄 */
+(function(){
+  var re=/works\/([a-z]+-\d+)[a-z]?\.mp4$/, m=location.pathname.match(re), to='/portfolio/';
+  if(m)(window.WORKS||[]).forEach(function(w){var n=(w.src||'').match(re); if(n&&n[1]===m[1])to='/portfolio/'+w.src;});
+  if(to!==location.pathname)location.replace(to);
+})();
+</script>
+</body>
+</html>

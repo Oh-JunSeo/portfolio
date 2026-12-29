@@ -264,4 +264,15 @@ window.WORKS = [
     edit: ['FFmpeg', 'ChatGPT'],
     refs: []
   },
+  {
+    cat: '광고',
+    ratio: '9:16',
+    src: 'works/ad-14.mp4',
+    poster: 'works/ad-14-t.webp',
+    title: 'LUNEVÉ 가상 주얼리 브랜드 광고',
+    video: ['Seedance 2.6'],
+    image: ['Seedream 5.5'],
+    edit: ['FFmpeg', 'ChatGPT'],
+    refs: []
+  },
 ];

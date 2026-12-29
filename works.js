@@ -166,7 +166,7 @@ window.WORKS = [
   {
     cat: '광고',
     ratio: '9:16',
-    src: 'works/ad-2.mp4',
+    src: 'works/ad-2b.mp4',
     poster: 'works/ad-2-t.webp',
     title: 'VELVEIL 가상 화장품 브랜드 광고',
     video: ['Seedance 2.6'],

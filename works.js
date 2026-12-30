@@ -103,7 +103,7 @@ window.WORKS = [
     title: '아버지의 개가 나를 길들인다 3화',
     video: ['Seedance 2.6', 'Muse Video 2.0'],
     image: ['Seedream 5.5'],
-    voice: ['MiniMax Voice'],
+    voice: ['MiniMax Speech'],
     edit: ['FFmpeg', 'Claude'],
     refs: []
   },
@@ -171,7 +171,7 @@ window.WORKS = [
     title: 'VELVEIL 가상 화장품 브랜드 광고',
     video: ['Seedance 2.6'],
     image: [],
-    voice: ['MiniMax Voice'],
+    voice: ['Seed Audio 1.5'],
     edit: ['FFmpeg', 'Codex'],
     refs: []
   },
